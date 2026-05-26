@@ -1,0 +1,476 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/webrtc-signal/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-05-19T13_55_47_915Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2026-05-19T13_55_47_915Z-debug-0.log
+11 silly packumentCache heap:1058537472 maxSize:264634368 maxEntrySize:132317184
+12 silly logfile done cleaning log files
+13 warn old lockfile
+13 warn old lockfile The package-lock.json file was created with an old version of npm,
+13 warn old lockfile so supplemental metadata must be fetched from the registry.
+13 warn old lockfile
+13 warn old lockfile This is a one-time fix-up, please be patient...
+13 warn old lockfile
+14 silly inflate node_modules/@socket.io/component-emitter
+15 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@socket.io%2fcomponent-emitter cache-miss
+16 http fetch GET 200 https://mirrors.tencentyun.com/npm/@socket.io%2fcomponent-emitter 472ms (cache revalidated)
+17 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@socket.io%2fcomponent-emitter set size:8950 disposed:false
+18 silly inflate node_modules/@types/cors
+19 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fcors cache-miss
+20 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fcors 218ms (cache revalidated)
+21 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fcors set size:40707 disposed:false
+22 silly inflate node_modules/@types/node
+23 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fnode cache-miss
+24 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fnode 468ms (cache updated)
+25 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fnode set size:undefined disposed:false
+26 silly inflate node_modules/@types/ws
+27 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fws cache-miss
+28 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fws 92ms (cache revalidated)
+29 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fws set size:104517 disposed:false
+30 silly inflate node_modules/accepts
+31 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/accepts cache-miss
+32 http fetch GET 200 https://mirrors.tencentyun.com/npm/accepts 16ms (cache updated)
+33 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/accepts set size:undefined disposed:false
+34 silly inflate node_modules/base64id
+35 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/base64id cache-miss
+36 http fetch GET 200 https://mirrors.tencentyun.com/npm/base64id 20ms (cache revalidated)
+37 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/base64id set size:3789 disposed:false
+38 silly inflate node_modules/body-parser
+39 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/body-parser cache-miss
+40 http fetch GET 200 https://mirrors.tencentyun.com/npm/body-parser 20ms (cache updated)
+41 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/body-parser set size:undefined disposed:false
+42 silly inflate node_modules/bytes
+43 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/bytes cache-miss
+44 http fetch GET 200 https://mirrors.tencentyun.com/npm/bytes 16ms (cache updated)
+45 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/bytes set size:undefined disposed:false
+46 silly inflate node_modules/call-bind-apply-helpers
+47 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/call-bind-apply-helpers cache-miss
+48 http fetch GET 200 https://mirrors.tencentyun.com/npm/call-bind-apply-helpers 220ms (cache updated)
+49 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/call-bind-apply-helpers set size:undefined disposed:false
+50 silly inflate node_modules/call-bound
+51 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/call-bound cache-miss
+52 http fetch GET 200 https://mirrors.tencentyun.com/npm/call-bound 33ms (cache updated)
+53 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/call-bound set size:undefined disposed:false
+54 silly inflate node_modules/content-disposition
+55 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-disposition cache-miss
+56 http fetch GET 200 https://mirrors.tencentyun.com/npm/content-disposition 206ms (cache updated)
+57 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-disposition set size:undefined disposed:false
+58 silly inflate node_modules/content-type
+59 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-type cache-miss
+60 http fetch GET 200 https://mirrors.tencentyun.com/npm/content-type 16ms (cache updated)
+61 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-type set size:undefined disposed:false
+62 silly inflate node_modules/cookie
+63 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cookie cache-miss
+64 http fetch GET 200 https://mirrors.tencentyun.com/npm/cookie 34ms (cache updated)
+65 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cookie set size:undefined disposed:false
+66 silly inflate node_modules/cookie-signature
+67 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cookie-signature cache-miss
+68 http fetch GET 200 https://mirrors.tencentyun.com/npm/cookie-signature 31ms (cache updated)
+69 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cookie-signature set size:undefined disposed:false
+70 silly inflate node_modules/cors
+71 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cors cache-miss
+72 http fetch GET 200 https://mirrors.tencentyun.com/npm/cors 18ms (cache updated)
+73 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/cors set size:undefined disposed:false
+74 silly inflate node_modules/debug
+75 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/debug cache-miss
+76 http fetch GET 200 https://mirrors.tencentyun.com/npm/debug 33ms (cache revalidated)
+77 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/debug set size:111470 disposed:false
+78 silly inflate node_modules/depd
+79 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/depd cache-miss
+80 http fetch GET 200 https://mirrors.tencentyun.com/npm/depd 23ms (cache updated)
+81 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/depd set size:undefined disposed:false
+82 silly inflate node_modules/dunder-proto
+83 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/dunder-proto cache-miss
+84 http fetch GET 200 https://mirrors.tencentyun.com/npm/dunder-proto 16ms (cache updated)
+85 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/dunder-proto set size:undefined disposed:false
+86 silly inflate node_modules/ee-first
+87 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ee-first cache-miss
+88 http fetch GET 200 https://mirrors.tencentyun.com/npm/ee-first 22ms (cache revalidated)
+89 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ee-first set size:6985 disposed:false
+90 silly inflate node_modules/encodeurl
+91 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/encodeurl cache-miss
+92 http fetch GET 200 https://mirrors.tencentyun.com/npm/encodeurl 12ms (cache updated)
+93 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/encodeurl set size:undefined disposed:false
+94 silly inflate node_modules/engine.io
+95 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io cache-miss
+96 http fetch GET 200 https://mirrors.tencentyun.com/npm/engine.io 240ms (cache updated)
+97 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io set size:undefined disposed:false
+98 silly inflate node_modules/engine.io/node_modules/accepts
+99 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/accepts cache-miss
+100 http fetch GET 200 https://mirrors.tencentyun.com/npm/accepts 14ms (cache hit)
+101 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/accepts set size:108770 disposed:false
+102 silly inflate node_modules/engine.io/node_modules/mime-db
+103 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-db cache-miss
+104 http fetch GET 200 https://mirrors.tencentyun.com/npm/mime-db 47ms (cache updated)
+105 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-db set size:undefined disposed:false
+106 silly inflate node_modules/engine.io/node_modules/mime-types
+107 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-types cache-miss
+108 http fetch GET 200 https://mirrors.tencentyun.com/npm/mime-types 38ms (cache updated)
+109 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-types set size:undefined disposed:false
+110 silly inflate node_modules/engine.io/node_modules/negotiator
+111 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/negotiator cache-miss
+112 http fetch GET 200 https://mirrors.tencentyun.com/npm/negotiator 26ms (cache revalidated)
+113 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/negotiator set size:28914 disposed:false
+114 silly inflate node_modules/engine.io-parser
+115 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io-parser cache-miss
+116 http fetch GET 200 https://mirrors.tencentyun.com/npm/engine.io-parser 208ms (cache revalidated)
+117 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io-parser set size:79312 disposed:false
+118 silly inflate node_modules/es-define-property
+119 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-define-property cache-miss
+120 http fetch GET 200 https://mirrors.tencentyun.com/npm/es-define-property 45ms (cache updated)
+121 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-define-property set size:undefined disposed:false
+122 silly inflate node_modules/es-errors
+123 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-errors cache-miss
+124 http fetch GET 200 https://mirrors.tencentyun.com/npm/es-errors 15ms (cache updated)
+125 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-errors set size:undefined disposed:false
+126 silly inflate node_modules/es-object-atoms
+127 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-object-atoms cache-miss
+128 http fetch GET 200 https://mirrors.tencentyun.com/npm/es-object-atoms 19ms (cache updated)
+129 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/es-object-atoms set size:undefined disposed:false
+130 silly inflate node_modules/escape-html
+131 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/escape-html cache-miss
+132 http fetch GET 200 https://mirrors.tencentyun.com/npm/escape-html 18ms (cache updated)
+133 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/escape-html set size:undefined disposed:false
+134 silly inflate node_modules/etag
+135 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/etag cache-miss
+136 http fetch GET 200 https://mirrors.tencentyun.com/npm/etag 21ms (cache updated)
+137 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/etag set size:undefined disposed:false
+138 silly inflate node_modules/express
+139 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/express cache-miss
+140 http fetch GET 200 https://mirrors.tencentyun.com/npm/express 37ms (cache updated)
+141 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/express set size:undefined disposed:false
+142 silly inflate node_modules/finalhandler
+143 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/finalhandler cache-miss
+144 http fetch GET 200 https://mirrors.tencentyun.com/npm/finalhandler 22ms (cache updated)
+145 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/finalhandler set size:undefined disposed:false
+146 silly inflate node_modules/forwarded
+147 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/forwarded cache-miss
+148 http fetch GET 200 https://mirrors.tencentyun.com/npm/forwarded 38ms (cache revalidated)
+149 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/forwarded set size:5846 disposed:false
+150 silly inflate node_modules/fresh
+151 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/fresh cache-miss
+152 http fetch GET 200 https://mirrors.tencentyun.com/npm/fresh 12ms (cache updated)
+153 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/fresh set size:undefined disposed:false
+154 silly inflate node_modules/function-bind
+155 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/function-bind cache-miss
+156 http fetch GET 200 https://mirrors.tencentyun.com/npm/function-bind 212ms (cache revalidated)
+157 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/function-bind set size:6322 disposed:false
+158 silly inflate node_modules/get-intrinsic
+159 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/get-intrinsic cache-miss
+160 http fetch GET 200 https://mirrors.tencentyun.com/npm/get-intrinsic 17ms (cache updated)
+161 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/get-intrinsic set size:undefined disposed:false
+162 silly inflate node_modules/get-proto
+163 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/get-proto cache-miss
+164 http fetch GET 200 https://mirrors.tencentyun.com/npm/get-proto 25ms (cache updated)
+165 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/get-proto set size:undefined disposed:false
+166 silly inflate node_modules/gopd
+167 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/gopd cache-miss
+168 http fetch GET 200 https://mirrors.tencentyun.com/npm/gopd 13ms (cache updated)
+169 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/gopd set size:undefined disposed:false
+170 silly inflate node_modules/has-symbols
+171 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/has-symbols cache-miss
+172 http fetch GET 200 https://mirrors.tencentyun.com/npm/has-symbols 196ms (cache updated)
+173 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/has-symbols set size:undefined disposed:false
+174 silly inflate node_modules/hasown
+175 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/hasown cache-miss
+176 http fetch GET 200 https://mirrors.tencentyun.com/npm/hasown 12ms (cache updated)
+177 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/hasown set size:undefined disposed:false
+178 silly inflate node_modules/http-errors
+179 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/http-errors cache-miss
+180 http fetch GET 200 https://mirrors.tencentyun.com/npm/http-errors 40ms (cache updated)
+181 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/http-errors set size:undefined disposed:false
+182 silly inflate node_modules/iconv-lite
+183 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/iconv-lite cache-miss
+184 http fetch GET 200 https://mirrors.tencentyun.com/npm/iconv-lite 384ms (cache revalidated)
+185 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/iconv-lite set size:70151 disposed:false
+186 silly inflate node_modules/inherits
+187 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/inherits cache-miss
+188 http fetch GET 200 https://mirrors.tencentyun.com/npm/inherits 26ms (cache updated)
+189 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/inherits set size:undefined disposed:false
+190 silly inflate node_modules/ipaddr.js
+191 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ipaddr.js cache-miss
+192 http fetch GET 200 https://mirrors.tencentyun.com/npm/ipaddr.js 73ms (cache updated)
+193 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ipaddr.js set size:undefined disposed:false
+194 silly inflate node_modules/is-promise
+195 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/is-promise cache-miss
+196 http fetch GET 200 https://mirrors.tencentyun.com/npm/is-promise 22ms (cache updated)
+197 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/is-promise set size:undefined disposed:false
+198 silly inflate node_modules/math-intrinsics
+199 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/math-intrinsics cache-miss
+200 http fetch GET 200 https://mirrors.tencentyun.com/npm/math-intrinsics 157ms (cache revalidated)
+201 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/math-intrinsics set size:3533 disposed:false
+202 silly inflate node_modules/media-typer
+203 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/media-typer cache-miss
+204 http fetch GET 200 https://mirrors.tencentyun.com/npm/media-typer 13ms (cache updated)
+205 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/media-typer set size:undefined disposed:false
+206 silly inflate node_modules/merge-descriptors
+207 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/merge-descriptors cache-miss
+208 http fetch GET 200 https://mirrors.tencentyun.com/npm/merge-descriptors 18ms (cache revalidated)
+209 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/merge-descriptors set size:7101 disposed:false
+210 silly inflate node_modules/mime-db
+211 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-db cache-miss
+212 http fetch GET 200 https://mirrors.tencentyun.com/npm/mime-db 6ms (cache hit)
+213 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-db set size:224090 disposed:false
+214 silly inflate node_modules/mime-types
+215 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-types cache-miss
+216 http fetch GET 200 https://mirrors.tencentyun.com/npm/mime-types 10ms (cache hit)
+217 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-types set size:187079 disposed:false
+218 silly inflate node_modules/ms
+219 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ms cache-miss
+220 http fetch GET 200 https://mirrors.tencentyun.com/npm/ms 23ms (cache updated)
+221 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ms set size:undefined disposed:false
+222 silly inflate node_modules/negotiator
+223 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/negotiator cache-hit
+224 silly inflate node_modules/object-assign
+225 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/object-assign cache-miss
+226 http fetch GET 200 https://mirrors.tencentyun.com/npm/object-assign 15ms (cache updated)
+227 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/object-assign set size:undefined disposed:false
+228 silly inflate node_modules/object-inspect
+229 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/object-inspect cache-miss
+230 http fetch GET 200 https://mirrors.tencentyun.com/npm/object-inspect 23ms (cache updated)
+231 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/object-inspect set size:undefined disposed:false
+232 silly inflate node_modules/on-finished
+233 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/on-finished cache-miss
+234 http fetch GET 200 https://mirrors.tencentyun.com/npm/on-finished 12ms (cache updated)
+235 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/on-finished set size:undefined disposed:false
+236 silly inflate node_modules/once
+237 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/once cache-miss
+238 http fetch GET 200 https://mirrors.tencentyun.com/npm/once 13ms (cache updated)
+239 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/once set size:undefined disposed:false
+240 silly inflate node_modules/parseurl
+241 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/parseurl cache-miss
+242 http fetch GET 200 https://mirrors.tencentyun.com/npm/parseurl 12ms (cache updated)
+243 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/parseurl set size:undefined disposed:false
+244 silly inflate node_modules/path-to-regexp
+245 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/path-to-regexp cache-miss
+246 http fetch GET 200 https://mirrors.tencentyun.com/npm/path-to-regexp 39ms (cache revalidated)
+247 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/path-to-regexp set size:97787 disposed:false
+248 silly inflate node_modules/proxy-addr
+249 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/proxy-addr cache-miss
+250 http fetch GET 200 https://mirrors.tencentyun.com/npm/proxy-addr 12ms (cache updated)
+251 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/proxy-addr set size:undefined disposed:false
+252 silly inflate node_modules/qs
+253 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/qs cache-miss
+254 http fetch GET 200 https://mirrors.tencentyun.com/npm/qs 17ms (cache updated)
+255 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/qs set size:undefined disposed:false
+256 silly inflate node_modules/range-parser
+257 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/range-parser cache-miss
+258 http fetch GET 200 https://mirrors.tencentyun.com/npm/range-parser 191ms (cache revalidated)
+259 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/range-parser set size:12195 disposed:false
+260 silly inflate node_modules/raw-body
+261 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/raw-body cache-miss
+262 http fetch GET 200 https://mirrors.tencentyun.com/npm/raw-body 15ms (cache updated)
+263 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/raw-body set size:undefined disposed:false
+264 silly inflate node_modules/router
+265 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/router cache-miss
+266 http fetch GET 200 https://mirrors.tencentyun.com/npm/router 24ms (cache revalidated)
+267 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/router set size:79978 disposed:false
+268 silly inflate node_modules/safer-buffer
+269 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/safer-buffer cache-miss
+270 http fetch GET 200 https://mirrors.tencentyun.com/npm/safer-buffer 21ms (cache revalidated)
+271 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/safer-buffer set size:6123 disposed:false
+272 silly inflate node_modules/send
+273 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/send cache-miss
+274 http fetch GET 200 https://mirrors.tencentyun.com/npm/send 21ms (cache updated)
+275 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/send set size:undefined disposed:false
+276 silly inflate node_modules/serve-static
+277 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/serve-static cache-miss
+278 http fetch GET 200 https://mirrors.tencentyun.com/npm/serve-static 21ms (cache updated)
+279 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/serve-static set size:undefined disposed:false
+280 silly inflate node_modules/setprototypeof
+281 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/setprototypeof cache-miss
+282 http fetch GET 200 https://mirrors.tencentyun.com/npm/setprototypeof 187ms (cache updated)
+283 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/setprototypeof set size:undefined disposed:false
+284 silly inflate node_modules/side-channel
+285 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel cache-miss
+286 http fetch GET 200 https://mirrors.tencentyun.com/npm/side-channel 12ms (cache updated)
+287 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel set size:undefined disposed:false
+288 silly inflate node_modules/side-channel-list
+289 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-list cache-miss
+290 http fetch GET 200 https://mirrors.tencentyun.com/npm/side-channel-list 21ms (cache updated)
+291 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-list set size:undefined disposed:false
+292 silly inflate node_modules/side-channel-map
+293 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-map cache-miss
+294 http fetch GET 200 https://mirrors.tencentyun.com/npm/side-channel-map 17ms (cache revalidated)
+295 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-map set size:3916 disposed:false
+296 silly inflate node_modules/side-channel-weakmap
+297 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-weakmap cache-miss
+298 http fetch GET 200 https://mirrors.tencentyun.com/npm/side-channel-weakmap 28ms (cache updated)
+299 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/side-channel-weakmap set size:undefined disposed:false
+300 silly inflate node_modules/socket.io
+301 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io cache-miss
+302 http fetch GET 200 https://mirrors.tencentyun.com/npm/socket.io 246ms (cache updated)
+303 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io set size:undefined disposed:false
+304 silly inflate node_modules/socket.io/node_modules/accepts
+305 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/accepts cache-hit
+306 silly inflate node_modules/socket.io/node_modules/mime-db
+307 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-db cache-hit
+308 silly inflate node_modules/socket.io/node_modules/mime-types
+309 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/mime-types cache-hit
+310 silly inflate node_modules/socket.io/node_modules/negotiator
+311 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/negotiator cache-hit
+312 silly inflate node_modules/socket.io-adapter
+313 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-adapter cache-miss
+314 http fetch GET 200 https://mirrors.tencentyun.com/npm/socket.io-adapter 200ms (cache updated)
+315 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-adapter set size:undefined disposed:false
+316 silly inflate node_modules/socket.io-parser
+317 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-parser cache-miss
+318 http fetch GET 200 https://mirrors.tencentyun.com/npm/socket.io-parser 186ms (cache updated)
+319 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-parser set size:undefined disposed:false
+320 silly inflate node_modules/statuses
+321 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/statuses cache-miss
+322 http fetch GET 200 https://mirrors.tencentyun.com/npm/statuses 11ms (cache updated)
+323 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/statuses set size:undefined disposed:false
+324 silly inflate node_modules/toidentifier
+325 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/toidentifier cache-miss
+326 http fetch GET 200 https://mirrors.tencentyun.com/npm/toidentifier 20ms (cache revalidated)
+327 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/toidentifier set size:6116 disposed:false
+328 silly inflate node_modules/type-is
+329 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/type-is cache-miss
+330 http fetch GET 200 https://mirrors.tencentyun.com/npm/type-is 15ms (cache updated)
+331 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/type-is set size:undefined disposed:false
+332 silly inflate node_modules/type-is/node_modules/content-type
+333 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-type cache-miss
+334 http fetch GET 200 https://mirrors.tencentyun.com/npm/content-type 9ms (cache hit)
+335 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/content-type set size:23954 disposed:false
+336 silly inflate node_modules/undici-types
+337 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/undici-types cache-miss
+338 http fetch GET 200 https://mirrors.tencentyun.com/npm/undici-types 30ms (cache updated)
+339 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/undici-types set size:undefined disposed:false
+340 silly inflate node_modules/unpipe
+341 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/unpipe cache-miss
+342 http fetch GET 200 https://mirrors.tencentyun.com/npm/unpipe 17ms (cache updated)
+343 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/unpipe set size:undefined disposed:false
+344 silly inflate node_modules/vary
+345 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/vary cache-miss
+346 http fetch GET 200 https://mirrors.tencentyun.com/npm/vary 10ms (cache updated)
+347 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/vary set size:undefined disposed:false
+348 silly inflate node_modules/wrappy
+349 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/wrappy cache-miss
+350 http fetch GET 200 https://mirrors.tencentyun.com/npm/wrappy 13ms (cache updated)
+351 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/wrappy set size:undefined disposed:false
+352 silly inflate node_modules/ws
+353 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ws cache-miss
+354 http fetch GET 200 https://mirrors.tencentyun.com/npm/ws 199ms (cache updated)
+355 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ws set size:undefined disposed:false
+356 silly idealTree buildDeps
+357 silly reify moves {}
+358 silly audit bulk request {
+358 silly audit   '@socket.io/component-emitter': [ '3.1.2' ],
+358 silly audit   '@types/cors': [ '2.8.19' ],
+358 silly audit   '@types/node': [ '25.9.0' ],
+358 silly audit   '@types/ws': [ '8.18.1' ],
+358 silly audit   accepts: [ '2.0.0', '1.3.8' ],
+358 silly audit   base64id: [ '2.0.0' ],
+358 silly audit   'body-parser': [ '2.2.2' ],
+358 silly audit   bytes: [ '3.1.2' ],
+358 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+358 silly audit   'call-bound': [ '1.0.4' ],
+358 silly audit   'content-disposition': [ '1.1.0' ],
+358 silly audit   'content-type': [ '1.0.5', '2.0.0' ],
+358 silly audit   cookie: [ '0.7.2' ],
+358 silly audit   'cookie-signature': [ '1.2.2' ],
+358 silly audit   cors: [ '2.8.6' ],
+358 silly audit   debug: [ '4.4.3' ],
+358 silly audit   depd: [ '2.0.0' ],
+358 silly audit   'dunder-proto': [ '1.0.1' ],
+358 silly audit   'ee-first': [ '1.1.1' ],
+358 silly audit   encodeurl: [ '2.0.0' ],
+358 silly audit   'engine.io': [ '6.6.7' ],
+358 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+358 silly audit   'mime-types': [ '2.1.35', '3.0.2' ],
+358 silly audit   negotiator: [ '0.6.3', '1.0.0' ],
+358 silly audit   'engine.io-parser': [ '5.2.3' ],
+358 silly audit   'es-define-property': [ '1.0.1' ],
+358 silly audit   'es-errors': [ '1.3.0' ],
+358 silly audit   'es-object-atoms': [ '1.1.1' ],
+358 silly audit   'escape-html': [ '1.0.3' ],
+358 silly audit   etag: [ '1.8.1' ],
+358 silly audit   express: [ '5.2.1' ],
+358 silly audit   finalhandler: [ '2.1.1' ],
+358 silly audit   forwarded: [ '0.2.0' ],
+358 silly audit   fresh: [ '2.0.0' ],
+358 silly audit   'function-bind': [ '1.1.2' ],
+358 silly audit   'get-intrinsic': [ '1.3.0' ],
+358 silly audit   'get-proto': [ '1.0.1' ],
+358 silly audit   gopd: [ '1.2.0' ],
+358 silly audit   'has-symbols': [ '1.1.0' ],
+358 silly audit   hasown: [ '2.0.3' ],
+358 silly audit   'http-errors': [ '2.0.1' ],
+358 silly audit   'iconv-lite': [ '0.7.2' ],
+358 silly audit   inherits: [ '2.0.4' ],
+358 silly audit   'ipaddr.js': [ '1.9.1' ],
+358 silly audit   'is-promise': [ '4.0.0' ],
+358 silly audit   'math-intrinsics': [ '1.1.0' ],
+358 silly audit   'media-typer': [ '1.1.0' ],
+358 silly audit   'merge-descriptors': [ '2.0.0' ],
+358 silly audit   ms: [ '2.1.3' ],
+358 silly audit   'object-assign': [ '4.1.1' ],
+358 silly audit   'object-inspect': [ '1.13.4' ],
+358 silly audit   'on-finished': [ '2.4.1' ],
+358 silly audit   once: [ '1.4.0' ],
+358 silly audit   parseurl: [ '1.3.3' ],
+358 silly audit   'path-to-regexp': [ '8.4.2' ],
+358 silly audit   'proxy-addr': [ '2.0.7' ],
+358 silly audit   qs: [ '6.15.2' ],
+358 silly audit   'range-parser': [ '1.2.1' ],
+358 silly audit   'raw-body': [ '3.0.2' ],
+358 silly audit   router: [ '2.2.0' ],
+358 silly audit   'safer-buffer': [ '2.1.2' ],
+358 silly audit   send: [ '1.2.1' ],
+358 silly audit   'serve-static': [ '2.2.1' ],
+358 silly audit   setprototypeof: [ '1.2.0' ],
+358 silly audit   'side-channel': [ '1.1.0' ],
+358 silly audit   'side-channel-list': [ '1.0.1' ],
+358 silly audit   'side-channel-map': [ '1.0.1' ],
+358 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+358 silly audit   'socket.io': [ '4.8.3' ],
+358 silly audit   'socket.io-adapter': [ '2.5.6' ],
+358 silly audit   'socket.io-parser': [ '4.2.6' ],
+358 silly audit   statuses: [ '2.0.2' ],
+358 silly audit   toidentifier: [ '1.0.1' ],
+358 silly audit   'type-is': [ '2.1.0' ],
+358 silly audit   'undici-types': [ '7.24.6' ],
+358 silly audit   unpipe: [ '1.0.0' ],
+358 silly audit   vary: [ '1.1.2' ],
+358 silly audit   wrappy: [ '1.0.2' ],
+358 silly audit   ws: [ '8.18.3' ]
+358 silly audit }
+359 http fetch POST 200 https://mirrors.tencentyun.com/npm/-/npm/v1/security/advisories/bulk 448ms
+360 silly audit report {
+360 silly audit report   ws: [
+360 silly audit report     {
+360 silly audit report       id: 1119108,
+360 silly audit report       url: 'https://github.com/advisories/GHSA-58qx-3vcg-4xpx',
+360 silly audit report       title: 'ws: Uninitialized memory disclosure',
+360 silly audit report       severity: 'moderate',
+360 silly audit report       vulnerable_versions: '>=8.0.0 <8.20.1',
+360 silly audit report       cwe: [Array],
+360 silly audit report       cvss: [Object]
+360 silly audit report     }
+360 silly audit report   ]
+360 silly audit report }
+361 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ws cache-miss
+362 http fetch GET 200 https://mirrors.tencentyun.com/npm/ws 10ms (cache hit)
+363 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/ws set size:296511 disposed:false
+364 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io cache-miss
+365 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-adapter cache-miss
+366 http fetch GET 200 https://mirrors.tencentyun.com/npm/socket.io-adapter 15ms (cache hit)
+367 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io-adapter set size:48564 disposed:false
+368 http fetch GET 200 https://mirrors.tencentyun.com/npm/engine.io 35ms (cache hit)
+369 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/engine.io set size:263934 disposed:false
+370 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io cache-miss
+371 http fetch GET 200 https://mirrors.tencentyun.com/npm/socket.io 16ms (cache hit)
+372 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/socket.io set size:248495 disposed:false
+373 verbose cwd /home/ubuntu/webrtc-signal/src
+374 verbose os Linux 5.4.0-216-generic
+375 verbose node v20.20.2
+376 verbose npm  v10.8.2
+377 verbose exit 0
+378 info ok

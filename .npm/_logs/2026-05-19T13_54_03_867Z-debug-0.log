@@ -1,0 +1,51 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/.cache/typescript/5.9/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm install @types/page@ts5.9
+8 verbose argv "install" "--ignore-scripts" "@types/page@ts5.9" "--save-dev" "--user-agent" "typesInstaller/5.9.3"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-05-19T13_54_03_867Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2026-05-19T13_54_03_867Z-debug-0.log
+11 silly packumentCache heap:1058537472 maxSize:264634368 maxEntrySize:132317184
+12 silly logfile done cleaning log files
+13 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fpage cache-miss
+14 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fpage 349ms (cache miss)
+15 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fpage set size:undefined disposed:false
+16 silly idealTree buildDeps
+17 silly fetch manifest @types/page@1.11.9
+18 silly packumentCache full:https://mirrors.tencentyun.com/npm/@types%2fpage cache-miss
+19 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fpage 22ms (cache miss)
+20 silly packumentCache full:https://mirrors.tencentyun.com/npm/@types%2fpage set size:undefined disposed:false
+21 silly placeDep ROOT @types/page@1.11.9 OK for:  want: 1.11.9
+22 silly reify moves {}
+23 silly audit bulk request {
+23 silly audit   '@types/body-parser': [ '1.19.6' ],
+23 silly audit   '@types/connect': [ '3.4.38' ],
+23 silly audit   '@types/express': [ '5.0.6' ],
+23 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+23 silly audit   '@types/http-errors': [ '2.0.5' ],
+23 silly audit   '@types/node': [ '25.9.0' ],
+23 silly audit   '@types/qs': [ '6.15.1' ],
+23 silly audit   '@types/range-parser': [ '1.2.7' ],
+23 silly audit   '@types/react': [ '19.2.14' ],
+23 silly audit   '@types/send': [ '1.2.1' ],
+23 silly audit   '@types/serve-static': [ '2.2.0' ],
+23 silly audit   csstype: [ '3.2.3' ],
+23 silly audit   'types-registry': [ '0.1.770' ],
+23 silly audit   'undici-types': [ '7.24.6' ],
+23 silly audit   '@types/page': [ '1.11.9' ]
+23 silly audit }
+24 silly tarball no local data for @types/page@http://mirrors.tencentyun.com/npm/@types/page/-/page-1.11.9.tgz. Extracting by manifest.
+25 http fetch GET 200 http://mirrors.tencentyun.com/npm/@types/page/-/page-1.11.9.tgz 35ms (cache miss)
+26 http fetch POST 200 https://mirrors.tencentyun.com/npm/-/npm/v1/security/advisories/bulk 357ms
+27 silly audit report {}
+28 silly ADD node_modules/@types/page
+29 verbose cwd /home/ubuntu/.cache/typescript/5.9
+30 verbose os Linux 5.4.0-216-generic
+31 verbose node v20.20.2
+32 verbose npm  v10.8.2
+33 verbose exit 0
+34 info ok

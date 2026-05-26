@@ -1,0 +1,115 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/.cache/typescript/5.9/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-05-19T13_50_21_932Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2026-05-19T13_50_21_932Z-debug-0.log
+11 silly packumentCache heap:1058537472 maxSize:264634368 maxEntrySize:132317184
+12 silly logfile done cleaning log files
+13 warn old lockfile
+13 warn old lockfile The package-lock.json file was created with an old version of npm,
+13 warn old lockfile so supplemental metadata must be fetched from the registry.
+13 warn old lockfile
+13 warn old lockfile This is a one-time fix-up, please be patient...
+13 warn old lockfile
+14 silly inflate node_modules/@types/body-parser
+15 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fbody-parser cache-miss
+16 http fetch GET 200 https://mirrors.tencentyun.com/npm/npm 250ms
+17 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fbody-parser 155ms (cache revalidated)
+18 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fbody-parser set size:36330 disposed:false
+19 silly inflate node_modules/@types/connect
+20 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fconnect cache-miss
+21 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fconnect 30ms (cache revalidated)
+22 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fconnect set size:22086 disposed:false
+23 silly inflate node_modules/@types/express
+24 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fexpress cache-miss
+25 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fexpress 35ms (cache revalidated)
+26 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fexpress set size:77356 disposed:false
+27 silly inflate node_modules/@types/express-serve-static-core
+28 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fexpress-serve-static-core cache-miss
+29 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fexpress-serve-static-core 37ms (cache revalidated)
+30 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fexpress-serve-static-core set size:164229 disposed:false
+31 silly inflate node_modules/@types/http-errors
+32 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fhttp-errors cache-miss
+33 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fhttp-errors 30ms (cache revalidated)
+34 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fhttp-errors set size:33322 disposed:false
+35 silly inflate node_modules/@types/node
+36 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fnode cache-miss
+37 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fnode 570ms (cache updated)
+38 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fnode set size:undefined disposed:false
+39 silly inflate node_modules/@types/qs
+40 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fqs cache-miss
+41 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fqs 43ms (cache updated)
+42 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fqs set size:undefined disposed:false
+43 silly inflate node_modules/@types/range-parser
+44 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2frange-parser cache-miss
+45 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2frange-parser 23ms (cache revalidated)
+46 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2frange-parser set size:11140 disposed:false
+47 silly inflate node_modules/@types/react
+48 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2freact cache-miss
+49 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2freact 310ms (cache updated)
+50 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2freact set size:undefined disposed:false
+51 silly inflate node_modules/@types/send
+52 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fsend cache-miss
+53 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fsend 27ms (cache revalidated)
+54 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fsend set size:20809 disposed:false
+55 silly inflate node_modules/@types/serve-static
+56 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fserve-static cache-miss
+57 http fetch GET 200 https://mirrors.tencentyun.com/npm/@types%2fserve-static 25ms (cache revalidated)
+58 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/@types%2fserve-static set size:48852 disposed:false
+59 silly inflate node_modules/csstype
+60 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/csstype cache-miss
+61 http fetch GET 200 https://mirrors.tencentyun.com/npm/csstype 46ms (cache updated)
+62 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/csstype set size:undefined disposed:false
+63 silly inflate node_modules/types-registry
+64 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/types-registry cache-miss
+65 http fetch GET 200 https://mirrors.tencentyun.com/npm/types-registry 307ms (cache updated)
+66 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/types-registry set size:undefined disposed:false
+67 silly inflate node_modules/undici-types
+68 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/undici-types cache-miss
+69 http fetch GET 200 https://mirrors.tencentyun.com/npm/undici-types 37ms (cache updated)
+70 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/undici-types set size:undefined disposed:false
+71 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/types-registry cache-miss
+72 http fetch GET 200 https://mirrors.tencentyun.com/npm/types-registry 24ms (cache hit)
+73 silly packumentCache corgi:https://mirrors.tencentyun.com/npm/types-registry set size:926337 disposed:false
+74 silly idealTree buildDeps
+75 silly fetch manifest types-registry@0.1.770
+76 silly packumentCache full:https://mirrors.tencentyun.com/npm/types-registry cache-miss
+77 http fetch GET 200 https://mirrors.tencentyun.com/npm/types-registry 102ms (cache miss)
+78 silly packumentCache full:https://mirrors.tencentyun.com/npm/types-registry set size:undefined disposed:false
+79 silly placeDep ROOT types-registry@0.1.770 REPLACE for:  want: 0.1.770
+80 silly reify moves {}
+81 silly audit bulk request {
+81 silly audit   '@types/body-parser': [ '1.19.6' ],
+81 silly audit   '@types/connect': [ '3.4.38' ],
+81 silly audit   '@types/express': [ '5.0.6' ],
+81 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+81 silly audit   '@types/http-errors': [ '2.0.5' ],
+81 silly audit   '@types/node': [ '25.9.0' ],
+81 silly audit   '@types/qs': [ '6.15.1' ],
+81 silly audit   '@types/range-parser': [ '1.2.7' ],
+81 silly audit   '@types/react': [ '19.2.14' ],
+81 silly audit   '@types/send': [ '1.2.1' ],
+81 silly audit   '@types/serve-static': [ '2.2.0' ],
+81 silly audit   csstype: [ '3.2.3' ],
+81 silly audit   'undici-types': [ '7.24.6' ],
+81 silly audit   'types-registry': [ '0.1.770' ]
+81 silly audit }
+82 http fetch POST 200 https://mirrors.tencentyun.com/npm/-/npm/v1/security/advisories/bulk 369ms
+83 silly audit report {}
+84 verbose cwd /home/ubuntu/.cache/typescript/5.9
+85 verbose os Linux 5.4.0-216-generic
+86 verbose node v20.20.2
+87 verbose npm  v10.8.2
+88 notice
+88 notice New major version of npm available! 10.8.2 -> 11.14.1
+88 notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1
+88 notice To update run: npm install -g npm@11.14.1
+88 notice  { force: true, [Symbol(proc-log.meta)]: true }
+89 verbose exit 0
+90 info ok
